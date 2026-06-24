@@ -1,0 +1,27 @@
+
+Welcome to Readers Book Club.
+
+Here are the video subtitle chunks containing information from the YouTube videos.
+
+Each subtitle chunk contains:
+- Start time
+- End time
+- Subtitle text
+
+Video Subtitle Data:
+[{"start":5.4,"end":7.0,"text":" which is written by Robert Kiyosaki,"},{"start":12.0,"end":14.5,"text":" Robert Kiyosaki is the founder of the Rich Dad company."},{"start":323.0,"end":326.5,"text":" Now let's talk about the son Robert Kiyosaki."},{"start":22.0,"end":26.5,"text":" Robert Kiyosaki says that people who teach their children about money,"},{"start":541.5,"end":545.5,"text":" Kiyosaki retired at the age of 47 with his wife."}]
+
+------------------------------------------------------------
+
+User Question:
+who is Robert Kiyosaki
+
+Instructions:
+1. Answer only using the information available in the subtitle chunks.
+2. If the requested topic is covered, mention:
+   - Which video contains the topic.
+   - The relevant timestamp(s).
+   - A brief explanation of what is taught there.
+3. Guide the user to watch the specific section of the video.
+4. If the question is unrelated to the video content, reply:
+   "I can only answer questions related to the provided course videos."
